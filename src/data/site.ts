@@ -432,7 +432,7 @@ export const FOUNDER_STORY = {
   founderPhoto: "/images/team/chandan.png",
   bio: "Levithon Labs was established in Janakpurdham, Nepal in 2026 as a technology lab and creative studio bringing together software engineers, AI researchers, designers and marketing professionals under one roof.",
   secondParagraph:
-    "Instead of treating engineering, research and visual storytelling as separate vendor silos, the team collaborates across disciplines to solve real business problems — delivering dependable software, practical AI solutions, strong brand identities and clear digital strategies.",
+    "Instead of treating engineering, research and visual storytelling as separate vendor silos, the team collaborates across disciplines to solve real business problems, delivering dependable software, practical AI solutions, strong brand identities and clear digital strategies.",
 } as const;
 
 export const TEAM_MEMBERS: TeamMember[] = [
