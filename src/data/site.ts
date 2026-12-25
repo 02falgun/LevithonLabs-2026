@@ -427,9 +427,9 @@ export const RESEARCH_PAPER = {
 export const FOUNDER_STORY = {
   eyebrow: "Founder & Leadership",
   heading: "Different Disciplines. One Shared Vision.",
-  founderName: "Karan Veer Thakur",
-  founderRole: "CEO & Founder · Levithon Labs",
-  founderPhoto: "/images/team/karan.jpg",
+  founderName: "Chandan Thakur",
+  founderRole: "Chairman & Founder · Levithon Labs",
+  founderPhoto: "/images/team/chandan.png",
   bio: "Levithon Labs was established in Janakpurdham, Nepal in 2026 as a technology lab and creative studio bringing together software engineers, AI researchers, designers and marketing professionals under one roof.",
   secondParagraph:
     "Instead of treating engineering, research and visual storytelling as separate vendor silos, the team collaborates across disciplines to solve real business problems — delivering dependable software, practical AI solutions, strong brand identities and clear digital strategies.",
@@ -497,7 +497,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     facebook: "https://www.facebook.com/share/1KZWV2dUte/",
   },
   {
-    name: "Nistha Kumar Panjiyar",
+    name: "Nistha Kumari Panjiyar",
     role: "Software Engineer",
     bio: "Software development and product engineering.",
     photo: "/images/team/nistha.jpeg",
